@@ -1,6 +1,6 @@
 Welcome to the Compare-OpenCV-SIFT-SURF-FAST-ORB wiki!
 
-I compare two algorithms at one time. The following picture show the results.
+I compare two algorithms at one time. The following images show the results.
 
 ![](https://github.com/chengtaow/Compare-OpenCV-SIFT-SURF-FAST-ORB/blob/master/FAST%20and%20SURF.png)
 
